@@ -1,7 +1,11 @@
 package DebugDemo;
 
 public class DebugDemo {
+<<<<<<< HEAD
 /*Prueba de git*/
+=======
+
+>>>>>>> 28a2cf47d2970271f9dfef6c3b2bbccdfed33457
     public static void main(String[] args) {
         int[] numeros = {10, 25, 30, 45, 50};
         int suma = 0;

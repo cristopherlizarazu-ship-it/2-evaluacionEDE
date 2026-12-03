@@ -8,6 +8,7 @@ public class Mago extends Personaje{
 		this.hechizos = hechizos;
 		this.ataque = ataque;
 	}
+<<<<<<< HEAD
 	public void meditar(int cantidad) {
 	hechizos+=cantidad;
 	}
@@ -27,4 +28,10 @@ public class Mago extends Personaje{
 		}
 	}
 	
+=======
+	public double meditar() {
+		double cantidad=2;
+		return hechizos+=cantidad;
+	}
+>>>>>>> 28a2cf47d2970271f9dfef6c3b2bbccdfed33457
 }

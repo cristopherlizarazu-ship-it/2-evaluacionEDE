@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 USE MI_TIENDA;
 CREATE TABLE OFICINAS(
 OFICINA	INTEGER(10)NOT NULL PRIMARY KEY,
@@ -40,4 +41,12 @@ IDPRODUCTO VARCHAR(15) NOT NULL,
 CANT INTEGER,
 foreign key(NUMCLIE) REFERENCES CLIENTES(NUMCLIE)
 ON DELETE RESTRICT
+=======
+USE recaudacion;
+create table vehiculos(
+matricula varchar(7)  primary key,
+marcaModelo varchar(50),
+impuesto decimal(6,2) not null default 50.00,
+check(impuesto>=10.00)
+>>>>>>> 28a2cf47d2970271f9dfef6c3b2bbccdfed33457
 );
