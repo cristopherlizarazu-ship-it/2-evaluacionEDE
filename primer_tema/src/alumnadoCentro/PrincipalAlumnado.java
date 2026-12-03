@@ -21,7 +21,7 @@ public class PrincipalAlumnado {
 			opcion=teclado.nextLine().charAt(0);
 			switch(opcion)
 			{
-			case 1:
+			case 1:matricula(alumnos,teclado);
 				break;
 			case 2:
 				break;
