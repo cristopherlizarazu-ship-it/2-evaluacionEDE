@@ -4,12 +4,22 @@ public class Personaje {
 	private String nombre;
 	private int nivel;
 	private int puntosVida;
+	private static int numeroPersonajes=0;
 	
 	public Personaje(String nombre, int nivel, int puntosVida) {
 		super();
 		this.nombre = nombre;
 		this.nivel = nivel;
 		this.puntosVida = puntosVida;
+		numeroPersonajes++;
+	}
+	
+	public static int getNumeroPersonajes() {
+		return numeroPersonajes;
+	}
+
+	public static void setNumeroPersonajes(int numeroPersonajes) {
+		Personaje.numeroPersonajes = numeroPersonajes;
 	}
 
 	public String getNombre() {
@@ -36,14 +46,16 @@ public class Personaje {
 		this.puntosVida = puntosVida;
 	}
 
-	@Override
-	public String toString() {
-		return "Personaje [nombre=" + nombre + ", nivel=" + nivel + ", puntosVida=" + puntosVida + "]";
-	}
-public String play() {
-	 
-}
-public double recibirDanio() {
 	
+	public void presentarse() {
+		System.out.println("nombre: "+nombre+"\nnivel: "+nivel+"\npuntos de vida: "+puntosVida); 
+	}
+public void play() {
+	
+		
+	}
+public void recibirDanio(int cantidad) {
+	puntosVida=puntosVida-cantidad;
 }
+
 }
