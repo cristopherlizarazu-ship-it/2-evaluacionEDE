@@ -1,25 +1,43 @@
 package alumnadoCentro;
 
+import java.time.LocalDate;
+
 public class Alumno {
-	private int nif;
+	private String nif;
 	private String nombre;
+	private LocalDate fechaNacimiento;
 	private Ciclo ciclo;
 	private boolean repetidor;
-	public Alumno(int nif, String nombre, Ciclo ciclo, boolean repetidor) {
+	
+	public Alumno(String nif, String nombre, LocalDate fechaNacimiento, Ciclo ciclo, boolean repetidor) {
 		super();
 		this.nif = nif;
 		this.nombre = nombre;
+		this.fechaNacimiento = fechaNacimiento;
 		this.ciclo = ciclo;
 		this.repetidor = repetidor;
 	}
+	
+	
+	public LocalDate getFechaNacimiento() {
+		return fechaNacimiento;
+	}
+
+
+	public void setFechaNacimiento(LocalDate fechaNacimiento) {
+		this.fechaNacimiento = fechaNacimiento;
+	}
+
+
 	@Override
 	public String toString() {
-		return "Alumno [nif=" + nif + ", nombre=" + nombre + ", ciclo=" + ciclo + ", repetidor=" + repetidor + "]";
+		return "Alumno [nif=" + nif + ", nombre=" + nombre + ", fechaNacimiento=" + fechaNacimiento + ", ciclo=" + ciclo
+				+ ", repetidor=" + repetidor + "]";
 	}
-	public int getNif() {
+	public String getNif() {
 		return nif;
 	}
-	public void setNif(int nif) {
+	public void setNif(String nif) {
 		this.nif = nif;
 	}
 	public String getNombre() {
