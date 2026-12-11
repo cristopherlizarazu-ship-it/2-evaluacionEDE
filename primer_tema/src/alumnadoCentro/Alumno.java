@@ -2,7 +2,7 @@ package alumnadoCentro;
 
 import java.time.LocalDate;
 
-public class Alumno {
+public class Alumno implements Comparable<Alumno>{
 	private String nif;
 	private String nombre;
 	private LocalDate fechaNacimiento;
@@ -57,6 +57,27 @@ public class Alumno {
 	}
 	public void setRepetidor(boolean repetidor) {
 		this.repetidor = repetidor;
+	}
+
+
+	@Override
+	public int compareTo(Alumno o) {
+		// TODO Auto-generated method stub
+		
+		// de "A" a la "Z"
+		//return this.nombre.compareToIgnoreCase(o.nombre);
+		
+		// de menor a mayor
+		//return this.fechaNacimiento.compareTo(o.fechaNacimiento);
+		
+		// segun el orden del ENUM
+		return this.ciclo.compareTo(o.ciclo);
+		
+		//de "true" a "false"
+		//return Boolean.compare(o.repetidor, this.repetidor);
+		
+		/*de "Z" a la "A"
+		return o.nombre.compareToIgnoreCase(this.nombre);*/
 	}
 
 }

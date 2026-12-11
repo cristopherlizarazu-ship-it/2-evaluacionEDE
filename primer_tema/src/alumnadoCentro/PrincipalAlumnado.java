@@ -2,6 +2,7 @@ package alumnadoCentro;
 
 import java.time.LocalDate;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.ListIterator;
 import java.util.Scanner;
 
@@ -9,10 +10,10 @@ public class PrincipalAlumnado {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		Scanner teclado = new Scanner(System.in);
+		/*Scanner teclado = new Scanner(System.in);
 		ArrayList<Alumno> alumno = new ArrayList<Alumno>();
-		alumno.add(new Alumno("654654", "marcos", LocalDate.of(2005, 8, 8), Ciclo.DAM, false));
-		alumno.add(new Alumno("654654", "marcos", LocalDate.of(2005, 8, 8), Ciclo.DAW, false));
+		alumno.add(new Alumno("654654", "marcos", LocalDate.parse("2005, 8, 8"), Ciclo.DAM, false));
+		alumno.add(new Alumno("654654", "marcos", LocalDate.parse("2005, 8, 8"), Ciclo.DAW, false));
 
 		char opcion;
 		do {
@@ -201,6 +202,19 @@ public class PrincipalAlumnado {
 			}
 		}
 	}
+	public static void modificarConEdad (ArrayList<Alumno> alumno, Scanner teclado) {
+		if (alumno.isEmpty()) {
+			System.out.println("AVISO: no hay alumnos introducidos");
+			return;
+		}
+		
+	System.out.println("introduce la edad: ");
+	int edad= Integer.parseInt(teclado.nextLine());
+	boolean encontrados =false;
+	Alumno alumnos=itAlumno.next();
+	
+		
+	}
 
 	public static void darDeBaja(ArrayList<Alumno> alumno, Scanner teclado) {
 		// para comprobar si el array list esta vacio o no
@@ -226,5 +240,33 @@ public class PrincipalAlumnado {
 		for (Alumno alumnos : alumno) {
 			System.out.println(alumnos.toString());
 		}
+		//para ordenar String 
+		ArrayList<String> nombresAl=new ArrayList<String>();
+		nombresAl.add("pepe");
+		nombresAl.add("Alba");
+		nombresAl.add("Aratz");
+		System.out.println(nombresAl.get(0).compareToIgnoreCase(nombresAl.get(1)));
+
+		for(String nombre:nombresAl) 
+			System.out.println(nombre);
+		
+			Collections.sort(nombresAl);
+			for(String nombre:nombresAl)
+		System.out.println(nombre);
+			//compara cual esta mas serca de la A cuando es -15 o mas serca de la z 15
+			System.out.println(nombresAl.get(0).compareToIgnoreCase(nombresAl.get(1)));
+			System.out.println("alba".compareToIgnoreCase("pepe"));*/
+		
+		ArrayList<Alumno> alumnos = new ArrayList<Alumno>();
+		alumnos.add(new Alumno("654654", "ariana", LocalDate.parse("2008-08-08"), Ciclo.DAW, false));
+		alumnos.add(new Alumno("659654", "marcos", LocalDate.parse("2008-08-07"), Ciclo.DAM, true));
+		for(Alumno alumno: alumnos) {
+			System.out.println(alumno.toString());
+		}
+		Collections.sort(alumnos);
+		for( Alumno alumno: alumnos) {
+			System.out.println(alumno.toString());
+		}
 	}
+		
 }
